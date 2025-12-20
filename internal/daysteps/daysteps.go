@@ -5,6 +5,7 @@ import (
 	"strconv"
 	"strings"
 	"time"
+
 	"github.com/Yandex-Practicum/tracker/internal/spentcalories"
 )
 
@@ -36,7 +37,7 @@ func parsePackage(data string) (int, time.Duration, error) {
 		return 0, 0, fmt.Errorf("количество шагов должно быть > 0")
 	}
 
-	durationStr := strings.TrimSpace(parts[1](https://golang-blog.blogspot.com/2020/07/package-time-in-golang-duration-methods.html))
+	durationStr := strings.TrimSpace(parts[1])
 
 	// Проверяем, что durationStr не содержит URL или других посторонних данных
 	if strings.Contains(durationStr, "http") || strings.Contains(durationStr, "https") {
